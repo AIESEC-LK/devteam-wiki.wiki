@@ -5,11 +5,10 @@ Welcome to the Dev.Team Wiki! This space is dedicated to providing all the infor
 
 ## Table of Contents
 
-1. [About Dev.Team](#about-devteam)
-2. [Team Responsibilities](#team-responsibilities)
-3. [Getting Started](#getting-started)
-4. [Technical Infrastructure](#technical-infrastructure)
-5. [Current Projects](#current-projects)
-6. [Development Guidelines](#development-guidelines)
-7. [Tools and Resources](#tools-and-resources)
-8. [Support and Contacts](#support-and-contacts)
+1. [About Dev.Team & Team Responsibilities](#team-responsibilities)
+2. [Getting Started](#getting-started)
+3. [Technical Infrastructure](#technical-infrastructure)
+4. [Current Projects](#current-projects)
+5. [Development Guidelines](#development-guidelines)
+6. [Tools and Resources](#tools-and-resources)
+7. [Support and Contacts](#support-and-contacts)
