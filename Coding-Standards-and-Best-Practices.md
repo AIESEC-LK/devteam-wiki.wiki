@@ -1,5 +1,3 @@
-# Coding Standards and Best Practices
-
 ## Code Style Guidelines
 
 ### Formatting
