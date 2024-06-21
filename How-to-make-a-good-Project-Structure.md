@@ -10,6 +10,7 @@ Organizing your project’s directory structure is crucial for maintaining clari
 - Follow a consistent structure across all projects to maintain uniformity.
 
 ### Example Directory Structure
+```
 project-root/
 │
 ├── src/ # Source code
@@ -29,7 +30,7 @@ project-root/
 ├── scripts/ # Build and deployment scripts
 │
 └── logs/ # Log files
-
+```
 
 ## File Organization
 
@@ -60,20 +61,20 @@ Proper module and package management ensures that dependencies are well-handled 
 ### JavaScript (Node.js)
 - Use `package.json` to manage dependencies.
 - Follow a structure like:
-
+```
 src/
 ├── controllers/
 ├── models/
 ├── routes/
 ├── services/
 └── utils/
-
+```
 - Use ES6 modules (`import`/`export`) or CommonJS modules (`require`/`module.exports`).
 
 ### Python
 - Use `requirements.txt` or `Pipfile` for dependency management.
 - Follow a structure like:
-
+```
 src/
 ├── package_name/
 │ ├── init.py
@@ -83,7 +84,7 @@ src/
 │ ├── init.py
 │ └── submodule.py
 └── tests/
-
+```
 - Use relative imports within a package and absolute imports for external packages.
 
 By adhering to these guidelines, you can maintain a clean, organized, and scalable project structure, facilitating easier collaboration and maintenance.
